@@ -9,7 +9,7 @@ import {
 	CardHeader,
 	CardTitle,
 } from "../components/ui/card";
-import { MessageSquare } from "lucide-react";
+import { Coffee, MessageSquare } from "lucide-react";
 import { useTheme } from "../hooks/useTheme";
 
 export const Route = createFileRoute("/")({ component: Lobby });
@@ -37,7 +37,7 @@ function Lobby() {
 	};
 
 	return (
-		<div className="min-h-screen bg-background flex items-center justify-center p-4">
+		<div className="min-h-screen bg-background flex flex-col items-center justify-center gap-4 p-4">
 			<Card className="w-full max-w-md">
 				<CardHeader className="text-center">
 					<div className="flex justify-center mb-2">
@@ -80,6 +80,15 @@ function Lobby() {
 					</Button>
 				</CardContent>
 			</Card>
+			<a
+				href="https://buymeacoffee.com/nearbycoder"
+				target="_blank"
+				rel="noreferrer"
+				className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground"
+			>
+				<Coffee className="size-3.5" aria-hidden="true" />
+				Buy me a coffee
+			</a>
 		</div>
 	);
 }
