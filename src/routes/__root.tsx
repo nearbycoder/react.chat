@@ -4,6 +4,7 @@ import {
 	Outlet,
 	Scripts,
 } from "@tanstack/react-router";
+import { VisitCounter } from "../components/VisitCounter";
 import {
 	CODE_THEME_KEY,
 	codeThemes,
@@ -53,6 +54,7 @@ function RootDocument() {
 		<html lang="en">
 			<head>
 				<HeadContent />
+				<VisitCounter />
 				{/* biome-ignore lint/security/noDangerouslySetInnerHtml: Static inline script applies initial dark class from selected code theme. */}
 				<script dangerouslySetInnerHTML={{ __html: themeScript }} />
 				<script
